@@ -57,6 +57,19 @@ uv run skrip/hubungkan.py                   # setelah selesai membedah
 - Pengunduhan otomatis bisa melanggar ketentuan Instagram dan berisiko membatasi akunmu. Pakai seperlunya dan tanggung sendiri risikonya.
 - Video tetap milik pembuatnya. Pakai hasilnya untuk belajar pribadi, dan jangan unggah ulang videonya.
 
+## Terima kasih
+
+Proyek ini berjalan berkat alat-alat berikut:
+
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) dan [gallery-dl](https://github.com/mikf/gallery-dl): mengunduh media
+- [FFmpeg](https://ffmpeg.org/) dan [PySceneDetect](https://www.scenedetect.com/): mengolah video dan mengambil gambar
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp): mengubah suara menjadi teks
+- [uv](https://docs.astral.sh/uv/): menjalankan skrip Python
+- [Obsidian](https://obsidian.md/): membaca dan menghubungkan catatan
+- [Claude Code](https://code.claude.com/docs): membedah bahan dan menulis catatan
+
+Fisabilah adalah proyek pribadi dan tidak berafiliasi dengan Instagram maupun pembuat alat-alat di atas.
+
 ## Lisensi
 
 Skrip dan tutorial ini memakai [lisensi MIT](LICENSE). Lisensi ini tidak mencakup video, caption, atau konten Instagram milik orang lain.
