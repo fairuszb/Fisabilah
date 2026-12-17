@@ -1,0 +1,31 @@
+filters:
+  and:
+    - file.inFolder("01 Video")
+properties:
+  file.name:
+    displayName: Catatan
+views:
+  - type: table
+    name: Sudah dibedah
+    filters:
+      and:
+        - status == "SELESAI"
+    order: [file.name, akun, kategori, jenis, nilai, tanggal_bedah]
+    sort:
+      - property: tanggal_bedah
+        direction: DESC
+  - type: table
+    name: Belum dibedah
+    filters:
+      and:
+        - status == "belum-dibedah"
+    order: [file.name, akun, kategori, jenis, tanggal_disimpan, link]
+  - type: table
+    name: Belum diverifikasi
+    filters:
+      and:
+        - status == "BELUM DIVERIFIKASI"
+    order: [file.name, akun, kategori, jenis, link]
+  - type: table
+    name: Semua
+    order: [file.name, akun, kategori, status, nilai, tanggal_disimpan]

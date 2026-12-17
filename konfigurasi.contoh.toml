@@ -1,0 +1,80 @@
+# Salin berkas ini menjadi "konfigurasi.toml", lalu sesuaikan.
+# konfigurasi.toml tidak ikut ke Git. Isian yang tidak ditulis di sana memakai nilai dari berkas ini.
+
+[lokasi]
+vault = "~/Documents/Fisabilah Vault"   # dibuka dengan Obsidian
+media = "~/Documents/Fisabilah Media"   # video, transkrip, frame, antrean (jangan ditaruh di dalam vault)
+
+[unduh]
+browser = "firefox"   # browser yang sudah login Instagram
+maks = 30             # batas simpanan per batch
+jeda = 30             # jeda dasar (detik); ditambah acak 0 sampai sebesar ini
+
+[whisper]
+program = ""          # path whisper-cli(.exe); kosong = cari di PATH
+model = ["~/tools/whisper/models/ggml-large-v3-turbo-q8_0.bin", "~/tools/whisper/models/ggml-small.bin"]
+bahasa = "auto"       # atau "id", "en"
+thread = 4
+
+[umum]
+zona_waktu = 7        # WIB = 7, WITA = 8, WIT = 9
+
+# Nama koleksi Instagram -> kategori. Diutamakan di atas kata kunci.
+[koleksi]
+# "Resep AI" = "AI Agent & Otomasi"
+
+# Urutan [[kategori]] = urutan pencocokan kata kunci (regex, huruf besar/kecil diabaikan).
+# prioritas kecil dibedah lebih dulu. Kategori tanpa kata_kunci menjadi penampung.
+[[kategori]]
+nama = "Keamanan Siber & OSINT"
+prioritas = 3
+kata_kunci = 'cyber|siber|osint|hacking|pentest|bugbounty|infosec|malware|forensic|phishing'
+
+[[kategori]]
+nama = "Crypto, Trading & Investasi"
+prioritas = 5
+kata_kunci = 'crypto|kripto|bitcoin|btc|trading|trader|forex|saham|stock|invest|keuangan|reksadana'
+
+[[kategori]]
+nama = "AI Agent & Otomasi"
+prioritas = 1
+kata_kunci = 'claude|agent|n8n|automat|otomas|chatgpt|openai|llm|prompt|gemini|deepseek|\bmcp\b|\bai\b|artificialintelligence'
+
+[[kategori]]
+nama = "Video, Desain & Konten Kreatif"
+prioritas = 2
+kata_kunci = 'cinematic|sinematik|film|video|blender|editing|aftereffects|premiere|capcut|davinci|foto|photo|kamera|camera|desain|design|\b3d\b|animasi|animation|contentcreator'
+
+[[kategori]]
+nama = "Coding & Open Source"
+prioritas = 4
+kata_kunci = 'github|opensource|open source|coding|programm|python|javascript|webdev|developer|linux|terminal'
+
+[[kategori]]
+nama = "Bisnis, Marketing & Karier"
+prioritas = 4
+kata_kunci = 'bisnis|business|startup|marketing|branding|sales|umkm|freelance|karier|career|linkedin|jualan'
+
+[[kategori]]
+nama = "Belajar Bahasa Inggris"
+prioritas = 6
+kata_kunci = 'english|bahasa ?inggris|ielts|toefl|vocabulary|grammar'
+
+[[kategori]]
+nama = "Pengembangan Diri & Motivasi"
+prioritas = 6
+kata_kunci = 'motivasi|motivation|mindset|selfdevelopment|selfimprovement|disiplin|discipline|produktif|productivity|habit|stoic'
+
+[[kategori]]
+nama = "Travel & Gaya Hidup"
+prioritas = 6
+kata_kunci = 'travel|liburan|wisata|vacation|fashion|style|outfit'
+
+[[kategori]]
+nama = "Olahraga, Kesehatan & Spiritual"
+prioritas = 6
+kata_kunci = '\bgym\b|fitness|workout|olahraga|sport|\blari\b|running|sehat|health|spiritual|meditas|mindful|islam'
+
+[[kategori]]
+nama = "Belum Terklasifikasi"
+prioritas = 9

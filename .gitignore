@@ -1,0 +1,30 @@
+# Tolak semua berkas, lalu izinkan satu per satu.
+# Data pribadi (ekspor Instagram, video, catatan, cookie, log) tidak akan ikut walau tersalin ke folder ini.
+*
+!*/
+!/.gitignore
+!/ATURAN-BEDAH.md
+!/CLAUDE.md
+!/README.md
+!/contoh/contoh-bedah.md
+!/docs/01-persiapan.md
+!/docs/02-ekspor-instagram.md
+!/docs/03-impor.md
+!/docs/04-ambil-isi.md
+!/docs/05-bedah.md
+!/docs/06-hubungkan-dan-rawat.md
+!/docs/07-masalah.md
+!/konfigurasi.contoh.toml
+!/skrip/ambil_isi.py
+!/skrip/catat_gagal.py
+!/skrip/hubungkan.py
+!/skrip/impor_reels.py
+!/skrip/konfig.py
+!/skrip/lihat.py
+!/skrip/progres.py
+!/skrip/rapat.py
+!/skrip/siapkan.py
+!/skrip/tuntas.py
+!/templat/Beranda.md
+!/templat/Catatan Induk.md
+!/templat/Semua Video.base
