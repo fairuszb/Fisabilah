@@ -56,3 +56,7 @@ uv run skrip/hubungkan.py                   # setelah selesai membedah
 - Saat membedah, transkrip, caption, dan gambar dibaca oleh Claude, jadi bahan itu dikirim ke layanan Anthropic.
 - Pengunduhan otomatis bisa melanggar ketentuan Instagram dan berisiko membatasi akunmu. Pakai seperlunya dan tanggung sendiri risikonya.
 - Video tetap milik pembuatnya. Pakai hasilnya untuk belajar pribadi, dan jangan unggah ulang videonya.
+
+## Lisensi
+
+Skrip dan tutorial ini memakai [lisensi MIT](LICENSE). Lisensi ini tidak mencakup video, caption, atau konten Instagram milik orang lain.
