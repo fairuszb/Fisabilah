@@ -1,8 +1,11 @@
 # Fisabilah (Progres Otak Kedua Reels Media)
 
-Ubah reels dan postingan yang kamu **simpan** di Instagram menjadi catatan Obsidian berbahasa Indonesia. Setiap catatan dibuat dari isi aslinya: suaranya ditranskrip, gambarnya dilihat, dan captionnya dibaca.
+##Ubah reels dan postingan yang kamu **simpan** di Instagram menjadi catatan Obsidian berbahasa Indonesia. Setiap catatan dibuat dari isi aslinya: suaranya ditranskrip, gambarnya dilihat, dan captionnya dibaca.
 
 Proyek oleh **ig: [fairuszb_](https://www.instagram.com/fairuszb_/)**
+
+<img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/3a74a350-3f0f-4c1c-a261-1f967bae4c7a" />
+
 
 ## Cara kerjanya
 
@@ -13,6 +16,8 @@ Proyek oleh **ig: [fairuszb_](https://www.instagram.com/fairuszb_/)**
 5. **Hubungkan.** Catatan yang mirip saling ditautkan, sehingga Graph view Obsidian tersambung.
 
 Aturan utamanya: **dilarang menduga**. Simpanan yang gagal diunduh ditandai `BELUM DIVERIFIKASI` dan isinya tidak dikarang.
+
+<img width="1600" height="500" alt="image" src="https://github.com/user-attachments/assets/5b9b8e48-103c-4352-b377-179e22c184f6" />
 
 ## Tutorial
 
